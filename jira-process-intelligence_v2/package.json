@@ -1,0 +1,20 @@
+{
+  "name": "jira-process-intelligence",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-Powered Software Process Intelligence dashboard for Red Hat OpenJira Process Dataset 2024",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.7",
+    "jszip": "^3.10.1",
+    "papaparse": "^5.4.1"
+  },
+  "devDependencies": {
+    "vite": "^6.0.5"
+  }
+}
