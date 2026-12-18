@@ -1,0 +1,9 @@
+{
+  "name": "jira-process-intelligence",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev":"vite --host 0.0.0.0", "build":"vite build", "preview":"vite preview --host 0.0.0.0"},
+  "dependencies": {"chart.js":"^4.4.7", "papaparse":"^5.4.1", "jszip":"^3.10.1"},
+  "devDependencies": {"vite":"^6.0.5"}
+}
